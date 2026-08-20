@@ -1,0 +1,15 @@
+<div class="mboa-list">
+    <h2>catalogue mboa</h2>
+    <div class="mboa">
+            @if (mboacard.isLoading()) {
+            <p>Chargement…</p>
+            } @else if (mboacard.error()) {
+            <p>Impossible de charger les produits.</p>
+            } @else {
+            @for(p of mboacard.value();track p.id){
+            <app-mboa-card [p]="p"></app-mboa-card>
+            }
+        }
+    </div>
+
+</div>

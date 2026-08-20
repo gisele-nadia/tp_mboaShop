@@ -1,0 +1,49 @@
+[
+  {
+    "id": "p1",
+    "nom": "sac de riz 5 kg",
+    "prix": 3500,
+    "categorie": "Epicerie",
+    "image":"assets/images/riz.webp",
+    "description":"riz parfumer long grain"
+  },
+  {
+    "id": "p2",
+    "nom": "bidon d'huile 5L",
+    "prix": 6000,
+    "categorie": "Epicerie",
+    "image":"assets/images/huile.webp",
+    "description":"riz parfumer long grain"
+  },
+  {"id": "p3",
+    "nom": "Regime de plantain",
+    "prix": 5000,
+    "categorie": "Marche",
+    "image":"assets/images/plantain.webp",
+    "description":"riz parfumer long grain"
+  },
+  {
+    "id": "p4",
+    "nom": "tomates",
+    "prix": 1000,
+    "categorie": "Marche",
+    "image":"assets/images/tomate.webp",
+    "description":"riz parfumer long grain"
+  },
+  {
+    "id": "p5",
+    "nom": "sac de sel ",
+    "prix": 3000,
+    "categorie": "Epicerie",
+    "image":"assets/images/sel.webp",
+    "description":"riz parfumer long grain"
+  },
+  {"id": "p6",
+    "nom": "viande hache",
+    "prix": 6000,
+    "categorie": "boucherie",
+    "image":"assets/images/viande.webp",
+    "description":"riz parfumer long grain"
+  }
+]
+

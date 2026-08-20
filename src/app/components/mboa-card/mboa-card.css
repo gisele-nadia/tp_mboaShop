@@ -1,0 +1,209 @@
+/* .app-mboa-list{
+    border-radius: 20px;
+    border: 2px solid #c15f3c;
+    box-shadow: 5px 5px 5px gray ;
+    width:300px;
+    height: 300px;
+    place-items: center;
+    transition: all 0.3s ease;   
+}
+.app-mboa-list:hover{
+    transform: translateY(-4px);
+}
+.mboa-list{
+    place-items:center;
+}
+
+h3{
+    text-transform: uppercase;
+}
+.categories{
+    color: gray;
+    font-style: italic;
+}
+
+ 
+ img{
+    border-radius: 10px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    place-items: center;
+    width: 180px;
+    height: 100px;   
+}
+.prix{
+    font-weight: bold;
+}
+button{
+    border: none;
+    place-items:center;
+    display: flex;
+    height: 30px;
+    border-radius: 10px;
+    border: 2px solid #c15f3c;
+    background-color:white;
+    margin-bottom:20px;
+    
+} */
+
+/* .mboa-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    justify-items: center;
+    padding: 20px;
+}
+
+.app-mboa-list {
+    width: 300px;
+    height: 420px;
+    border: 2px solid #c15f3c;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    background: #fff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.app-mboa-list:hover {
+    transform: translateY(-5px);
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.25);
+}
+
+img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    text-transform: uppercase;
+    font-size: 18px;
+    margin: 10px 0 5px;
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.categories {
+    color: gray;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.description {
+    flex: 1;
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.prix {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c15f3c;
+    margin-bottom: 15px;
+}
+
+button {
+    margin-top: auto;
+    width: 80%;
+    height: 40px;
+    border: 2px solid #c15f3c;
+    border-radius: 10px;
+    background-color: white;
+    color: #c15f3c;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #c15f3c;
+    color: white;
+} */
+
+.app-mboa-list {
+  height: 100%;
+}
+
+.mboa-list {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+
+.mboa-list:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.mboa-list img {
+  width: 100%;
+  height: 160px;
+  background-repeat: no-repeat;
+  /* background-size: cover; */
+  object-fit: cover;
+  background: #f2f2f2;
+}
+
+.mboa-list h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 12px 12px 4px;
+}
+
+.mboa-list p {
+  margin: 0 12px 8px;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+.mboa-list p.categories {
+  font-size: 0.78rem;
+  color: #888;
+}
+
+.mboa-list p.prix {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #e07b1a;
+  margin-top: auto;
+}
+
+.mboa-list button {
+  margin: 0 12px 12px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  border: solid 1px #c15f3c ;
+  color: black;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.mboa-list button:hover {
+  background: #c15f3c;
+  color: #fff;
+
+}

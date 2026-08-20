@@ -1,0 +1,30 @@
+<!-- <div class="app-mboa-list">
+      <div class="mboa-list">
+            <img [src]="p().image" [alt]="p.nom">
+            <h3>{{p().nom}}</h3>
+            <p>{{p().description}} </p>
+            <p class="categories">
+                categories:{{p().categorie | json}}
+            </p>
+      <p>{{ p().nom }} — {{ p().prix | currency:'XAF':'symbol':'1.0-0' }}</p>
+   </div>
+
+</div> -->
+
+<div class="app-mboa-list">
+  <div class="mboa-list">
+    <img [src]="p().image" [alt]="p().nom">
+
+    <h3>{{ p().nom }}</h3>
+
+    <p>{{ p().description }}</p>
+    <p class="categories">
+      Catégories : {{ p().categorie | json }}
+    </p>
+    <p class="prix">
+      <!-- {{ p().nom }} — {{ p().prix | currency:'XAF':'symbol':'1.0-0' }} -->
+         {{ p().prix | currency:'XAF':'symbol':'1.0-0' }}
+    </p>
+    <button> ajouter aux panier</button>
+  </div>
+</div>
